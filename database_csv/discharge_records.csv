@@ -1,0 +1,19 @@
+id,visit_id,patient_id,discharge_summary,follow_up_instructions,approved_by_id,approved_by_doctor_id,approved_at,discharge_status,discharged_at
+1,3,3,"DISCHARGE SUMMARY DRAFT (VERIFIED RECORDS ONLY)
+Patient: Aravind Nair (PAT-2026-003)
+Visit: VIS-2026-003 (emergency) | Complaint: Minor road accident trauma, right forearm
+Condition: Recorded inpatient/outpatient care
+Blockers: 1 diagnostic order(s) not yet completed.
+Recommended Follow-up: Within 7 days.",Continue prescribed medications and attend follow-up review.,1,,,discharged,2026-12-17T10:30:00.608250+05:30
+2,2,2,"DISCHARGE SUMMARY DRAFT (VERIFIED RECORDS ONLY)
+Patient: Meenakshi Iyer (PAT-2026-002)
+Visit: VIS-2026-002 (inpatient) | Complaint: Persistent high fever and dehydration
+Condition: Acute Febrile Illness & Dehydration
+Blockers: 1 diagnostic order(s) not yet completed.
+Recommended Follow-up: Within 14 days.",Continue prescribed medications and attend follow-up review.,1,,,discharged,2026-12-17T11:12:12.413302+05:30
+3,8,6,"DISCHARGE SUMMARY DRAFT (VERIFIED RECORDS ONLY)
+Patient: Anudeep (PAT-2026-006)
+Visit: VIS-2026-008 (outpatient) | Complaint: ...
+Condition: Recorded inpatient/outpatient care
+Blockers: None
+Recommended Follow-up: Within 14 days.",Continue prescribed medications and attend follow-up review.,1,,,discharged,2026-12-18T11:02:05.562875+05:30

@@ -1,0 +1,14 @@
+id,doc_type,title,patient_id,visit_id,content,approval_status,ai_mode,created_by_id,reviewed_by_id,reviewed_at,created_at
+1,operational_summary,Morning Shift Operational Readiness Summary (Demo),,,"SHIFT HANDOVER SUMMARY (SYNTHETIC DATA)
+- ICU Occupancy: 2/4 occupied, 1 available (ICU-03), 1 in maintenance (ICU-04).
+- Emergency Bay: 1/3 occupied (EMG-01), 2 available.
+- Pharmacy Alerts: Ceftriaxone 1g (18 vials) and Epinephrine 1mg/mL (14 ampoules, near-expiry).
+- Pending Triage Confirmation: 1 urgent trauma case (VIS-2026-003).",draft,simulated,5,,,2026-12-16T15:15:03.347003+05:30
+2,patient_summary,Patient Summary Draft — Meenakshi Iyer,2,,"DRAFT PATIENT SUMMARY (PENDING STAFF REVIEW)
+Notice: Generated strictly from verified MEDIOPS database records.
+
+- Patient: Meenakshi Iyer (PAT-2026-002), Age 48, Female, Blood Group: A+
+- Visit VIS-2026-002 (inpatient, status: admitted) | Chief Complaint: Persistent high fever and dehydration
+- Intake: Arrival=walk_in, Allergies=None known, Current Meds=Metformin 500mg
+
+Reviewer Checklist: Verify all vitals and operational notes before approving.",draft,simulated,1,,,2026-12-18T11:06:55.574133+05:30

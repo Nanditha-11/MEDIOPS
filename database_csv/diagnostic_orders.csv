@@ -1,0 +1,7 @@
+id,order_code,patient_id,visit_id,ordered_by_doctor_id,assigned_technician_id,equipment_id,scheduled_slot,test_name,test_category,priority,status,notes,due_at,created_at
+1,LAB-2026-001,1,1,1,,,,Troponin-I & ECG Panel,Biochemistry,emergency,completed,,2026-12-16T12:15:02.949198+05:30,2026-12-16T11:15:02.949198+05:30
+2,LAB-2026-002,3,3,2,,,,Right Forearm X-Ray (AP/Lateral),Radiology,urgent,delayed,,2026-12-16T15:45:02.949198+05:30,2026-12-16T14:30:02.949198+05:30
+3,LAB-2026-003,2,2,3,,,,Complete Blood Count & Dengue NS1,Hematology,normal,delayed,,2026-12-16T15:00:02.949198+05:30,2026-12-16T12:15:02.949198+05:30
+4,LAB-2026-004,5,,1,7,1,2026-12-18T16:22:00,X-Ray,Biochemistry,normal,completed,,2026-12-18T16:13:14.725019+05:30,2026-12-18T10:13:14.734017+05:30
+5,LAB-2026-005,3,,1,,,,x-ray,Biochemistry,normal,completed,,2026-12-18T17:00:35.158420+05:30,2026-12-18T11:00:35.165670+05:30
+6,LAB-2026-006,7,,1,,,,scanning,Biochemistry,normal,pending,,2026-12-18T17:47:10.786628+05:30,2026-12-18T11:47:10.794534+05:30

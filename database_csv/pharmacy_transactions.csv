@@ -1,0 +1,6 @@
+id,batch_id,transaction_type,quantity,reference_note,performed_by_id,created_at
+1,1,stock_in,120,Initial inventory seed,7,2026-12-16T15:15:03.332952+05:30
+2,2,stock_in,18,Initial inventory seed,7,2026-12-16T15:15:03.337991+05:30
+3,3,stock_in,14,Initial inventory seed,7,2026-12-16T15:15:03.338946+05:30
+4,4,stock_in,200,Initial inventory seed,7,2026-12-16T15:15:03.339946+05:30
+5,2,stock_out,1,,1,2026-12-18T11:02:27.172054+05:30

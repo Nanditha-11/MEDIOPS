@@ -1,0 +1,319 @@
+id,user_id,username,user_role,action,resource_type,resource_id,details,created_at
+1,1,admin,Admin,SYSTEM_SEED,Database,,Initialized MEDIOPS synthetic demonstration dataset.,2026-12-16T15:15:03.351946+05:30
+2,5,nurse.patel,Nurse,BED_ALLOCATED,Bed,ICU-01,Allocated ICU-01 to synthetic patient PAT-2026-001.,2026-12-16T15:15:03.351946+05:30
+3,1,admin,Admin,LOGIN,User,1,Signed in as Admin,2026-12-16T15:15:21.971035+05:30
+4,1,admin,Admin,RAG_KNOWLEDGE_SEARCH,KnowledgeDocument,,Query: ICU triage protocol,2026-12-16T15:15:38.875969+05:30
+5,1,admin,Admin,LOGIN,User,1,Signed in as Admin,2026-12-16T15:36:00.654703+05:30
+6,1,admin,Admin,LOGIN,User,1,Signed in as Admin,2026-12-16T15:56:01.745344+05:30
+7,1,admin,Admin,SUPERVISOR_MONITOR_SWEEP,SupervisorMonitor,manual,Alerts=4,2026-12-16T15:56:01.872984+05:30
+8,,system,System,OTP_SENT,OTPRecord,anudeepnagula999@gmail.com,Purpose=verification via Brevo,2026-12-16T16:01:06.469890+05:30
+9,12,Anudeep,Patient,PATIENT_PORTAL_REGISTERED,Patient,PAT-2026-006,Self-registered portal account Anudeep,2026-12-16T16:10:36.923374+05:30
+10,12,Anudeep,Patient,LOGOUT,User,12,User logged out,2026-12-16T16:10:49.205580+05:30
+11,12,Anudeep,Patient,OTP_SENT,OTPRecord,anudeepnagula999@gmail.com,Purpose=login via Brevo,2026-12-16T16:11:21.475626+05:30
+12,12,Anudeep,Patient,LOGIN_WITH_OTP,User,12,Signed in via Brevo Email OTP (Patient),2026-12-16T16:11:35.829003+05:30
+13,12,Anudeep,Patient,LOGOUT,User,12,User logged out,2026-12-16T16:12:03.803886+05:30
+14,13,karan,Patient,PATIENT_PORTAL_REGISTERED,Patient,PAT-2026-007,Self-registered portal account karan,2026-12-16T16:13:19.674272+05:30
+15,13,karan,Patient,LOGOUT,User,13,User logged out,2026-12-16T16:13:23.913087+05:30
+16,13,karan,Patient,OTP_SENT,OTPRecord,sirumallasaisrikaran@gmail.com,Purpose=login via Brevo,2026-12-16T16:13:34.391325+05:30
+17,13,karan,Patient,LOGIN_WITH_OTP,User,13,Signed in via Brevo Email OTP (Patient),2026-12-16T16:13:51.304446+05:30
+18,13,karan,Patient,LOGOUT,User,13,User logged out,2026-12-16T16:13:56.901454+05:30
+19,2,dr.sharma,Doctor,LOGIN,User,2,Signed in as Doctor,2026-12-17T09:59:33.223824+05:30
+20,2,dr.sharma,Doctor,LOGOUT,User,2,User logged out,2026-12-17T09:59:36.186272+05:30
+21,1,admin,Admin,LOGIN,User,1,Signed in as Admin,2026-12-17T10:08:19.878574+05:30
+22,2,dr.sharma,Doctor,LOGIN,User,2,Signed in as Doctor,2026-12-17T10:25:17.406651+05:30
+23,3,dr.kulkarni,Doctor,LOGIN,User,3,Signed in as Doctor,2026-12-17T10:25:17.905927+05:30
+24,4,dr.menon,Doctor,LOGIN,User,4,Signed in as Doctor,2026-12-17T10:25:18.411327+05:30
+25,14,dr.reddy,Doctor,LOGIN,User,14,Signed in as Doctor,2026-12-17T10:25:18.920364+05:30
+26,15,dr.gupta,Doctor,LOGIN,User,15,Signed in as Doctor,2026-12-17T10:25:19.421610+05:30
+27,1,admin,Admin,LOGIN,User,1,Signed in as Admin,2026-12-17T10:25:36.731120+05:30
+28,1,admin,Admin,APPOINTMENT_UPDATED,Appointment,APT-2026-001,Status=completed,2026-12-17T10:27:06.081454+05:30
+29,1,admin,Admin,OPD_TOKEN_UPDATED,OPDToken,OPD-001,Status=consulting,2026-12-17T10:27:12.578181+05:30
+30,1,admin,Admin,OPD_TOKEN_UPDATED,OPDToken,OPD-002,Status=completed,2026-12-17T10:27:20.805984+05:30
+31,1,admin,Admin,BED_RELEASED,Bed,EMG-01,Released bed to cleaning_required state,2026-12-17T10:27:35.971653+05:30
+32,1,admin,Admin,SUPERVISOR_CONDITION_DETECTED,ResourceEvent,2,Bed EMG-01 moved to maintenance.,2026-12-17T10:27:40.975617+05:30
+33,1,admin,Admin,BED_STATUS_CHANGED,Bed,EMG-01,Status=maintenance,2026-12-17T10:27:40.975617+05:30
+34,1,admin,Admin,BED_CLEANING_CLEARED,Bed,EMG-01,Sanitization verified by Dr. Vikram Mehta (Admin),2026-12-17T10:27:48.511639+05:30
+35,1,admin,Admin,LAB_STATUS_UPDATED,DiagnosticOrder,LAB-2026-003,Status=delayed,2026-12-17T10:29:28.177267+05:30
+36,1,admin,Admin,COMPLAINT_UPDATED,PatientComplaint,CMP-2026-001,Status=resolved,2026-12-17T10:29:45.422992+05:30
+37,1,admin,Admin,PATIENT_DISCHARGED,Visit,VIS-2026-003,Released bed=None,2026-12-17T10:30:00.648384+05:30
+38,1,admin,Admin,LOGOUT,User,1,User logged out,2026-12-17T10:42:16.795233+05:30
+39,1,admin,Admin,LOGIN,User,1,Signed in as Admin,2026-12-17T11:06:51.017245+05:30
+40,1,admin,Admin,LOGOUT,User,1,User logged out,2026-12-17T11:06:54.329516+05:30
+41,1,admin,Admin,LOGIN,User,1,Signed in as Admin,2026-12-17T11:10:24.656560+05:30
+42,1,admin,Admin,LOGOUT,User,1,User logged out,2026-12-17T11:11:08.993919+05:30
+43,11,patient.meenakshi,Patient,LOGIN,User,11,Signed in as Patient,2026-12-17T11:11:18.596664+05:30
+44,11,patient.meenakshi,Patient,LOGOUT,User,11,User logged out,2026-12-17T11:11:24.059716+05:30
+45,1,admin,Admin,LOGIN,User,1,Signed in as Admin,2026-12-17T11:11:30.810588+05:30
+46,1,admin,Admin,APPOINTMENT_UPDATED,Appointment,APT-2026-002,Status=completed,2026-12-17T11:11:56.529862+05:30
+47,1,admin,Admin,PATIENT_DISCHARGED,Visit,VIS-2026-002,Released bed=GEN-01,2026-12-17T11:12:12.460632+05:30
+48,1,admin,Admin,LOGOUT,User,1,User logged out,2026-12-17T11:12:14.249878+05:30
+49,11,patient.meenakshi,Patient,LOGIN,User,11,Signed in as Patient,2026-12-17T11:12:22.268199+05:30
+50,11,patient.meenakshi,Patient,LOGOUT,User,11,User logged out,2026-12-17T11:13:02.149305+05:30
+51,1,admin,Admin,LOGIN,User,1,Signed in as Admin,2026-12-17T11:39:46.533123+05:30
+52,10,patient.ramesh,Patient,LOGIN,User,10,Signed in as Patient,2026-12-17T11:39:47.002410+05:30
+53,1,admin,Admin,LOGIN,User,1,Signed in as Admin,2026-12-17T11:40:51.778719+05:30
+54,10,patient.ramesh,Patient,LOGIN,User,10,Signed in as Patient,2026-12-17T11:43:18.016085+05:30
+55,10,patient.ramesh,Patient,LOGOUT,User,10,User logged out,2026-12-17T11:43:25.102321+05:30
+56,2,dr.sharma,Doctor,LOGIN,User,2,Signed in as Doctor,2026-12-17T11:43:34.259903+05:30
+57,2,dr.sharma,Doctor,LOGOUT,User,2,User logged out,2026-12-17T11:53:05.191586+05:30
+58,1,admin,Admin,LOGIN,User,1,Signed in as Admin,2026-12-17T11:53:13.343426+05:30
+59,1,admin,Admin,LOGIN,User,1,Signed in as Admin,2026-12-17T11:54:57.274584+05:30
+60,10,patient.ramesh,Patient,LOGIN,User,10,Signed in as Patient,2026-12-17T11:54:57.735571+05:30
+61,1,admin,Admin,ROLE_CHATBOT_QUERY,RoleChatbot,Admin,how to allocate bed,2026-12-17T11:55:02.223683+05:30
+62,10,patient.ramesh,Patient,ROLE_CHATBOT_QUERY,RoleChatbot,Patient,how to approve doctor,2026-12-17T11:55:02.469922+05:30
+63,1,admin,Admin,ROLE_CHATBOT_QUERY,RoleChatbot,Admin,How to approve newly registered Doctor accounts and send email confirmation?,2026-12-17T11:55:45.848462+05:30
+64,1,admin,Admin,ROLE_CHATBOT_QUERY,RoleChatbot,Admin,how to send notification,2026-12-17T11:56:15.662198+05:30
+65,1,admin,Admin,ROLE_CHATBOT_QUERY,RoleChatbot,Admin,check lab data,2026-12-17T11:57:55.126837+05:30
+66,1,admin,Admin,ROLE_CHATBOT_QUERY,RoleChatbot,Admin,diagnostics and lab,2026-12-17T11:58:22.665916+05:30
+67,1,admin,Admin,LOGIN,User,1,Signed in as Admin,2026-12-17T12:02:21.230155+05:30
+68,1,admin,Admin,ROLE_CHATBOT_QUERY,RoleChatbot,Admin,diagnostics and lab,2026-12-17T12:02:24.693681+05:30
+69,1,admin,Admin,ROLE_CHATBOT_QUERY,RoleChatbot,Admin,diagnostics,2026-12-17T12:04:17.640292+05:30
+70,1,admin,Admin,LOGOUT,User,1,User logged out,2026-12-17T13:40:46.004022+05:30
+71,10,patient.ramesh,Patient,LOGIN,User,10,Signed in as Patient,2026-12-17T13:41:13.133801+05:30
+72,10,patient.ramesh,Patient,ROLE_CHATBOT_QUERY,RoleChatbot,Patient,next appointment,2026-12-17T13:41:36.414080+05:30
+73,10,patient.ramesh,Patient,LOGOUT,User,10,User logged out,2026-12-17T13:52:49.514485+05:30
+74,1,admin,Admin,LOGIN,User,1,Signed in as Admin,2026-12-17T14:19:00.256532+05:30
+75,1,admin,Admin,LOGIN,User,1,Signed in as Admin,2026-12-17T14:20:56.145819+05:30
+76,1,admin,Admin,VISIT_CREATED,Visit,VIS-2026-005,Recorded visit for Siddharth Bose,2026-12-17T14:23:23.685358+05:30
+77,1,admin,Admin,LOGOUT,User,1,User logged out,2026-12-17T14:24:16.951677+05:30
+78,1,admin,Admin,LOGIN,User,1,Signed in as Admin,2026-12-17T14:37:11.662343+05:30
+79,1,admin,Admin,LOGOUT,User,1,User logged out,2026-12-17T14:49:30.445730+05:30
+80,7,pharma.iyer,Pharmacist,LOGIN,User,7,Signed in as Pharmacist,2026-12-17T14:49:39.084005+05:30
+81,7,pharma.iyer,Pharmacist,ROLE_CHATBOT_QUERY,RoleChatbot,Pharmacist,stock details,2026-12-17T14:50:16.415040+05:30
+82,7,pharma.iyer,Pharmacist,LOGOUT,User,7,User logged out,2026-12-17T14:50:28.197394+05:30
+83,1,admin,Admin,LOGIN,User,1,Signed in as Admin,2026-12-17T14:50:47.382283+05:30
+84,1,admin,Admin,LOGOUT,User,1,User logged out,2026-12-17T14:51:13.309538+05:30
+85,1,admin,Admin,LOGIN,User,1,Signed in as Admin,2026-12-17T14:59:33.831560+05:30
+86,1,admin,Admin,LOGIN,User,1,Signed in as Admin,2026-12-17T15:17:32.624039+05:30
+87,1,admin,Admin,LOGIN,User,1,Signed in as Admin,2026-12-18T09:43:51.514771+05:30
+88,1,admin,Admin,ROLE_CHATBOT_QUERY,RoleChatbot,Admin,How to add doctors or approve newly registered Doctor accounts with email confirmation?,2026-12-18T09:44:16.687607+05:30
+89,1,admin,Admin,LOGOUT,User,1,User logged out,2026-12-18T09:45:38.262198+05:30
+90,1,admin,Admin,LOGIN,User,1,Signed in as Admin,2026-12-18T09:45:51.411114+05:30
+91,1,admin,Admin,ROLE_CHATBOT_QUERY,RoleChatbot,Admin,"How to manage diagnostic orders, laboratory queues, technicians, equipment, and lab reports?",2026-12-18T09:46:07.417088+05:30
+92,1,admin,Admin,LOGOUT,User,1,User logged out,2026-12-18T09:58:48.300386+05:30
+93,6,reception.rao,Receptionist,LOGIN,User,6,Signed in as Receptionist,2026-12-18T10:01:03.607247+05:30
+94,6,reception.rao,Receptionist,LOGOUT,User,6,User logged out,2026-12-18T10:01:12.150088+05:30
+95,7,pharma.iyer,Pharmacist,LOGIN,User,7,Signed in as Pharmacist,2026-12-18T10:01:22.707910+05:30
+96,7,pharma.iyer,Pharmacist,LOGOUT,User,7,User logged out,2026-12-18T10:01:26.301477+05:30
+97,1,admin,Admin,LOGIN,User,1,Signed in as Admin,2026-12-18T10:01:37.933695+05:30
+98,1,admin,Admin,VISIT_CREATED,Visit,VIS-2026-006,Recorded visit for Siddharth Bose,2026-12-18T10:02:40.273445+05:30
+99,1,admin,Admin,INTAKE_UPDATED,PatientIntake,6,Complete=False,2026-12-18T10:03:05.865041+05:30
+100,1,admin,Admin,TRIAGE_RECORDED,TriageRecord,3,Priority=urgent,2026-12-18T10:03:36.411367+05:30
+101,1,admin,Admin,TRIAGE_CONFIRMED,TriageRecord,3,Confirmed priority=urgent,2026-12-18T10:03:44.513519+05:30
+102,1,admin,Admin,ROUTING_CONFIRMED,DepartmentRouting,2,Confirmed General Medicine,2026-12-18T10:04:01.784411+05:30
+103,1,admin,Admin,TRIAGE_CONFIRMED,TriageRecord,2,Confirmed priority=urgent,2026-12-18T10:06:02.981268+05:30
+104,1,admin,Admin,VISIT_CREATED,Visit,VIS-2026-007,Recorded visit for Anudeep,2026-12-18T10:07:21.986501+05:30
+105,1,admin,Admin,TRIAGE_RECORDED,TriageRecord,4,Priority=standard,2026-12-18T10:07:47.892975+05:30
+106,1,admin,Admin,LOGOUT,User,1,User logged out,2026-12-18T10:08:00.494052+05:30
+107,14,dr.reddy,Doctor,LOGIN,User,14,Signed in as Doctor,2026-12-18T10:08:11.099181+05:30
+108,14,dr.reddy,Doctor,DOCTOR_AVAILABILITY_UPDATED,Doctor,DOC-104,Status=available,2026-12-18T10:08:33.539231+05:30
+109,14,dr.reddy,Doctor,LOGOUT,User,14,User logged out,2026-12-18T10:08:38.210394+05:30
+110,1,admin,Admin,LOGIN,User,1,Signed in as Admin,2026-12-18T10:08:46.875437+05:30
+111,1,admin,Admin,VISIT_CREATED,Visit,VIS-2026-008,Recorded visit for Anudeep,2026-12-18T10:09:32.441686+05:30
+112,1,admin,Admin,LOGOUT,User,1,User logged out,2026-12-18T10:09:51.861900+05:30
+113,2,dr.sharma,Doctor,LOGIN,User,2,Signed in as Doctor,2026-12-18T10:10:02.178585+05:30
+114,2,dr.sharma,Doctor,LOGOUT,User,2,User logged out,2026-12-18T10:11:55.458062+05:30
+115,6,reception.rao,Receptionist,LOGIN,User,6,Signed in as Receptionist,2026-12-18T10:12:04.086911+05:30
+116,6,reception.rao,Receptionist,LOGOUT,User,6,User logged out,2026-12-18T10:12:08.750971+05:30
+117,3,dr.kulkarni,Doctor,LOGIN,User,3,Signed in as Doctor,2026-12-18T10:12:16.390578+05:30
+118,3,dr.kulkarni,Doctor,LOGOUT,User,3,User logged out,2026-12-18T10:12:24.142880+05:30
+119,8,lab.verma,Lab Staff,LOGIN,User,8,Signed in as Lab Staff,2026-12-18T10:12:33.746747+05:30
+120,8,lab.verma,Lab Staff,LOGOUT,User,8,User logged out,2026-12-18T10:12:41.776623+05:30
+121,2,dr.sharma,Doctor,LOGIN,User,2,Signed in as Doctor,2026-12-18T10:12:52.883617+05:30
+122,2,dr.sharma,Doctor,LAB_ORDER_CREATED,DiagnosticOrder,LAB-2026-004,Ordered X-Ray,2026-12-18T10:13:14.726006+05:30
+123,2,dr.sharma,Doctor,LAB_RESULT_VERIFIED,DiagnosticResult,1,Verified by Dr. Ananya Sharma,2026-12-18T10:13:20.902275+05:30
+124,2,dr.sharma,Doctor,LOGOUT,User,2,User logged out,2026-12-18T10:13:23.676371+05:30
+125,8,lab.verma,Lab Staff,LOGIN,User,8,Signed in as Lab Staff,2026-12-18T10:13:33.604891+05:30
+126,8,lab.verma,Lab Staff,LOGOUT,User,8,User logged out,2026-12-18T10:13:40.888973+05:30
+127,2,dr.sharma,Doctor,LOGIN,User,2,Signed in as Doctor,2026-12-18T10:13:51.152930+05:30
+128,2,dr.sharma,Doctor,LOGOUT,User,2,User logged out,2026-12-18T10:15:33.863568+05:30
+129,12,Anudeep,Patient,OTP_SENT,OTPRecord,anudeepnagula999@gmail.com,Purpose=password_reset via Brevo,2026-12-18T10:16:07.302096+05:30
+130,12,Anudeep,Patient,PASSWORD_RESET_WITH_OTP,User,12,Password reset verified via Brevo Email OTP,2026-12-18T10:16:59.572029+05:30
+131,12,Anudeep,Patient,LOGIN,User,12,Signed in as Patient,2026-12-18T10:17:12.862255+05:30
+132,12,Anudeep,Patient,LOGOUT,User,12,User logged out,2026-12-18T10:38:35.315583+05:30
+133,2,dr.sharma,Doctor,LOGIN,User,2,Signed in as Doctor,2026-12-18T10:39:35.305958+05:30
+134,2,dr.sharma,Doctor,TRIAGE_CONFIRMED,TriageRecord,4,Confirmed priority=standard,2026-12-18T10:42:03.342132+05:30
+135,2,dr.sharma,Doctor,LOGOUT,User,2,User logged out,2026-12-18T10:42:04.890504+05:30
+136,14,dr.reddy,Doctor,LOGIN,User,14,Signed in as Doctor,2026-12-18T10:42:34.672245+05:30
+137,14,dr.reddy,Doctor,LOGOUT,User,14,User logged out,2026-12-18T10:42:40.914242+05:30
+138,6,reception.rao,Receptionist,LOGIN,User,6,Signed in as Receptionist,2026-12-18T10:42:49.729441+05:30
+139,6,reception.rao,Receptionist,BILL_CREATED,BillingRecord,BILL-2026-002,Net total=840.0 for karan,2026-12-18T10:47:17.954421+05:30
+140,6,reception.rao,Receptionist,BILL_PAYMENT_UPDATED,BillingRecord,BILL-2026-002,Status=paid,2026-12-18T10:47:57.177614+05:30
+141,6,reception.rao,Receptionist,BILL_CREATED,BillingRecord,BILL-2026-003,Net total=840.0 for karan,2026-12-18T10:48:07.087841+05:30
+142,6,reception.rao,Receptionist,BILL_PAYMENT_UPDATED,BillingRecord,BILL-2026-003,Status=paid,2026-12-18T10:48:33.535645+05:30
+143,6,reception.rao,Receptionist,BILL_CREATED,BillingRecord,BILL-2026-004,Net total=840.0 for karan,2026-12-18T10:48:52.768438+05:30
+144,6,reception.rao,Receptionist,BILL_CREATED,BillingRecord,BILL-2026-005,Net total=1.0 for karan,2026-12-18T10:49:38.306131+05:30
+145,6,reception.rao,Receptionist,BILL_PAYMENT_UPDATED,BillingRecord,BILL-2026-005,Status=paid,2026-12-18T10:49:58.390006+05:30
+146,6,reception.rao,Receptionist,LOGOUT,User,6,User logged out,2026-12-18T10:50:34.554886+05:30
+147,1,admin,Admin,LOGIN,User,1,Signed in as Admin,2026-12-18T10:51:08.307845+05:30
+148,1,admin,Admin,DOCTOR_AVAILABILITY_UPDATED,Doctor,DOC-103,Status=busy,2026-12-18T10:51:24.591160+05:30
+149,1,admin,Admin,LAB_RESOURCES_ASSIGNED,DiagnosticOrder,LAB-2026-004,"Technician=Arjun Verma, Equipment=1",2026-12-18T10:52:19.714897+05:30
+150,1,admin,Admin,LAB_STATUS_UPDATED,DiagnosticOrder,LAB-2026-004,Status=delayed,2026-12-18T10:52:45.581190+05:30
+151,1,admin,Admin,LAB_STATUS_UPDATED,DiagnosticOrder,LAB-2026-004,Status=delayed,2026-12-18T10:52:59.826613+05:30
+152,1,admin,Admin,LAB_RESULT_RECORDED,DiagnosticOrder,LAB-2026-004,Completed diagnostic report,2026-12-18T10:53:33.387800+05:30
+153,1,admin,Admin,LAB_STATUS_UPDATED,DiagnosticOrder,LAB-2026-002,Status=delayed,2026-12-18T10:53:36.571618+05:30
+154,1,admin,Admin,VISIT_CREATED,Visit,VIS-2026-009,Recorded visit for Aravind Nair -> Dr. Ananya Sharma,2026-12-18T10:55:03.277422+05:30
+155,1,admin,Admin,INTAKE_UPDATED,PatientIntake,9,Complete=False,2026-12-18T10:55:25.835901+05:30
+156,1,admin,Admin,TRIAGE_RECORDED,TriageRecord,5,Priority=urgent,2026-12-18T10:55:42.667449+05:30
+157,1,admin,Admin,LOGOUT,User,1,User logged out,2026-12-18T10:55:49.572283+05:30
+158,2,dr.sharma,Doctor,LOGIN,User,2,Signed in as Doctor,2026-12-18T10:55:58.984783+05:30
+159,2,dr.sharma,Doctor,TRIAGE_CONFIRMED,TriageRecord,5,Confirmed priority=urgent,2026-12-18T10:56:14.865768+05:30
+160,2,dr.sharma,Doctor,LOGOUT,User,2,User logged out,2026-12-18T10:56:21.376648+05:30
+161,1,admin,Admin,LOGIN,User,1,Signed in as Admin,2026-12-18T10:56:28.716465+05:30
+162,1,admin,Admin,APPOINTMENT_BOOKED,Appointment,APT-2026-004,Booked Meenakshi Iyer with Dr. Priya Menon,2026-12-18T10:57:39.326169+05:30
+163,1,admin,Admin,LOGOUT,User,1,User logged out,2026-12-18T10:57:53.577773+05:30
+164,4,dr.menon,Doctor,LOGIN,User,4,Signed in as Doctor,2026-12-18T10:58:02.654730+05:30
+165,4,dr.menon,Doctor,APPOINTMENT_UPDATED,Appointment,APT-2026-004,Status=completed,2026-12-18T10:58:10.247723+05:30
+166,4,dr.menon,Doctor,LOGOUT,User,4,User logged out,2026-12-18T10:58:12.824083+05:30
+167,1,admin,Admin,LOGIN,User,1,Signed in as Admin,2026-12-18T10:58:19.698232+05:30
+168,1,admin,Admin,OPD_TOKEN_ISSUED,OPDToken,OPD-003,Priority=routine,2026-12-18T10:58:40.745650+05:30
+169,1,admin,Admin,OPD_TOKEN_UPDATED,OPDToken,OPD-003,Status=consulting,2026-12-18T10:58:43.918012+05:30
+170,1,admin,Admin,BED_ALLOCATED,Bed,EMG-01,Allocated to Meenakshi Iyer,2026-12-18T10:58:56.067196+05:30
+171,1,admin,Admin,NURSING_TASK_CREATED,NursingTask,3,...,2026-12-18T10:59:46.353768+05:30
+172,1,admin,Admin,LAB_STATUS_UPDATED,DiagnosticOrder,LAB-2026-002,Status=delayed,2026-12-18T10:59:56.576987+05:30
+173,1,admin,Admin,LOGOUT,User,1,User logged out,2026-12-18T11:00:07.863262+05:30
+174,2,dr.sharma,Doctor,LOGIN,User,2,Signed in as Doctor,2026-12-18T11:00:14.865758+05:30
+175,2,dr.sharma,Doctor,LAB_ORDER_CREATED,DiagnosticOrder,LAB-2026-005,Ordered x-ray,2026-12-18T11:00:35.159428+05:30
+176,2,dr.sharma,Doctor,LOGOUT,User,2,User logged out,2026-12-18T11:00:38.902379+05:30
+177,8,lab.verma,Lab Staff,LOGIN,User,8,Signed in as Lab Staff,2026-12-18T11:00:46.722425+05:30
+178,8,lab.verma,Lab Staff,LAB_STATUS_UPDATED,DiagnosticOrder,LAB-2026-005,Status=processing,2026-12-18T11:00:57.017884+05:30
+179,8,lab.verma,Lab Staff,LAB_RESULT_RECORDED,DiagnosticOrder,LAB-2026-005,Completed diagnostic report,2026-12-18T11:01:05.492693+05:30
+180,8,lab.verma,Lab Staff,LOGOUT,User,8,User logged out,2026-12-18T11:01:08.873844+05:30
+181,2,dr.sharma,Doctor,LOGIN,User,2,Signed in as Doctor,2026-12-18T11:01:17.588213+05:30
+182,2,dr.sharma,Doctor,LAB_RESULT_VERIFIED,DiagnosticResult,3,Verified by Dr. Ananya Sharma,2026-12-18T11:01:29.153096+05:30
+183,2,dr.sharma,Doctor,LOGOUT,User,2,User logged out,2026-12-18T11:01:31.645852+05:30
+184,1,admin,Admin,LOGIN,User,1,Signed in as Admin,2026-12-18T11:01:39.189599+05:30
+185,1,admin,Admin,PATIENT_DISCHARGED,Visit,VIS-2026-008,Released bed=None,2026-12-18T11:02:05.605708+05:30
+186,1,admin,Admin,PHARMACY_STOCK_OUT,MedicineBatch,BCH-2408B,Qty=1,2026-12-18T11:02:27.159051+05:30
+187,1,admin,Admin,EQUIPMENT_STATUS_UPDATED,Equipment,EQP-003,Status=operational,2026-12-18T11:02:55.960389+05:30
+188,1,admin,Admin,PROCUREMENT_UPDATED,ProcurementOrder,PO-2026-001,Status=received,2026-12-18T11:03:16.288877+05:30
+189,1,admin,Admin,AMBULANCE_REQUESTED,AmbulanceRequest,AMB-2026-002,Status=dispatched,2026-12-18T11:03:47.230816+05:30
+190,1,admin,Admin,AMBULANCE_STATUS_UPDATED,AmbulanceRequest,AMB-2026-002,Status=completed,2026-12-18T11:03:51.787752+05:30
+191,1,admin,Admin,BILL_CREATED,BillingRecord,BILL-2026-006,Net total=800.0 for Meenakshi Iyer,2026-12-18T11:04:14.763910+05:30
+192,1,admin,Admin,BILL_PAYMENT_UPDATED,BillingRecord,BILL-2026-006,Status=paid,2026-12-18T11:04:20.211042+05:30
+193,1,admin,Admin,SUPERVISOR_CONDITION_DETECTED,ResourceEvent,3,Arjun Verma marked absent for morning shift on 2026-12-16.,2026-12-18T11:04:48.764960+05:30
+194,1,admin,Admin,SHIFT_ATTENDANCE_UPDATED,StaffShift,7,Attendance=absent,2026-12-18T11:04:48.764960+05:30
+195,1,admin,Admin,SHIFT_ATTENDANCE_UPDATED,StaffShift,7,Attendance=scheduled,2026-12-18T11:04:53.914968+05:30
+196,1,admin,Admin,SHIFT_SCHEDULED,StaffShift,8,Dr. Rohan Kulkarni on 2026-12-18 (evening),2026-12-18T11:05:05.275131+05:30
+197,1,admin,Admin,SHIFT_SCHEDULED,StaffShift,9,Dr. Ananya Sharma on 2026-12-18 (evening),2026-12-18T11:05:19.190817+05:30
+198,1,admin,Admin,SUPERVISOR_WORKFLOW_STARTED,AgentRun,RUN-20261218053544,Emergency bed workflow triggered for patient Meenakshi Iyer,2026-12-18T11:05:44.852070+05:30
+199,1,admin,Admin,AI_PLAN_APPROVED,HumanApproval,1,"Executed: Allocated bed ICU-03, Assigned Dr. Ananya Sharma, Assigned nurse support (Deepak Joshi, RN)",2026-12-18T11:06:12.922546+05:30
+200,1,admin,Admin,AI_DOC_DRAFTED,AIGeneratedDocument,2,"Type=patient_summary, mode=simulated",2026-12-18T11:06:55.577136+05:30
+201,1,admin,Admin,PATIENT_NOTIFICATION_SENT,Notification,ADM-20261218053925307277,Sent 'General Announcement' notification 'appointment' to 1 patient(s) (all=False),2026-12-18T11:09:25.309273+05:30
+202,1,admin,Admin,ROLE_CHATBOT_QUERY,RoleChatbot,Admin,How to allocate a bed to a patient and manage ward availability?,2026-12-18T11:10:08.530738+05:30
+203,1,admin,Admin,LOGOUT,User,1,User logged out,2026-12-18T11:10:48.219604+05:30
+204,12,Anudeep,Patient,LOGIN,User,12,Signed in as Patient,2026-12-18T11:11:08.839950+05:30
+205,12,Anudeep,Patient,LOGOUT,User,12,User logged out,2026-12-18T11:11:26.839877+05:30
+206,6,reception.rao,Receptionist,LOGIN,User,6,Signed in as Receptionist,2026-12-18T11:11:33.745115+05:30
+207,6,reception.rao,Receptionist,LOGOUT,User,6,User logged out,2026-12-18T11:11:41.313548+05:30
+208,10,patient.ramesh,Patient,LOGIN,User,10,Signed in as Patient,2026-12-18T11:11:49.112612+05:30
+209,10,patient.ramesh,Patient,ROLE_CHATBOT_QUERY,RoleChatbot,Patient,"How do I check my admission date, assigned bed/ward, condition, and consulted doctor?",2026-12-18T11:12:34.861119+05:30
+210,10,patient.ramesh,Patient,LOGOUT,User,10,User logged out,2026-12-18T11:12:39.799938+05:30
+211,8,lab.verma,Lab Staff,LOGIN,User,8,Signed in as Lab Staff,2026-12-18T11:12:47.766154+05:30
+212,8,lab.verma,Lab Staff,LOGOUT,User,8,User logged out,2026-12-18T11:12:59.168184+05:30
+213,7,pharma.iyer,Pharmacist,LOGIN,User,7,Signed in as Pharmacist,2026-12-18T11:13:08.803203+05:30
+214,7,pharma.iyer,Pharmacist,LOGOUT,User,7,User logged out,2026-12-18T11:13:28.281912+05:30
+215,9,manager.nair,Hospital Manager,LOGIN,User,9,Signed in as Hospital Manager,2026-12-18T11:13:38.719941+05:30
+216,9,manager.nair,Hospital Manager,LOGOUT,User,9,User logged out,2026-12-18T11:14:01.275155+05:30
+217,1,admin,Admin,LOGIN,User,1,Signed in as Admin,2026-12-18T11:14:41.041937+05:30
+218,1,admin,Admin,LAB_STATUS_UPDATED,DiagnosticOrder,LAB-2026-002,Status=delayed,2026-12-18T11:15:20.496440+05:30
+219,1,admin,Admin,LOGOUT,User,1,User logged out,2026-12-18T11:16:25.890041+05:30
+220,,system,System,STAFF_REGISTRATION_REQUESTED,DoctorRegistrationRequest,1,"Sarika (Doctor, Sarika, tekumatlarenuka8@gmail.com) pending Admin approval",2026-12-18T11:18:31.681266+05:30
+221,1,admin,Admin,LOGIN,User,1,Signed in as Admin,2026-12-18T11:18:44.597196+05:30
+222,1,admin,Admin,STAFF_REGISTRATION_APPROVED,DoctorRegistrationRequest,1,"Approved Doctor Sarika -> DOC-106 (Sarika, tekumatlarenuka8@gmail.com)",2026-12-18T11:19:30.191856+05:30
+223,1,admin,Admin,LOGOUT,User,1,User logged out,2026-12-18T11:20:17.296046+05:30
+224,1,admin,Admin,LOGIN,User,1,Signed in as Admin,2026-12-18T11:21:33.229545+05:30
+225,1,admin,Admin,LAB_STATUS_UPDATED,DiagnosticOrder,LAB-2026-002,Status=delayed,2026-12-18T11:21:41.230822+05:30
+226,1,admin,Admin,VISIT_CREATED,Visit,VIS-2026-010,Recorded visit for Anudeep -> Dr. Ananya Sharma,2026-12-18T11:27:01.318791+05:30
+227,1,admin,Admin,TRIAGE_RECORDED,TriageRecord,6,Priority=standard,2026-12-18T11:27:27.024094+05:30
+228,1,admin,Admin,LAB_STATUS_UPDATED,DiagnosticOrder,LAB-2026-002,Status=delayed,2026-12-18T11:27:44.484007+05:30
+229,1,admin,Admin,LOGOUT,User,1,User logged out,2026-12-18T11:28:22.757641+05:30
+230,1,admin,Admin,LOGIN,User,1,Signed in as Admin,2026-12-18T11:29:47.445217+05:30
+231,1,admin,Admin,LOGOUT,User,1,User logged out,2026-12-18T11:30:09.148892+05:30
+232,1,admin,Admin,LOGIN,User,1,Signed in as Admin,2026-12-18T11:31:46.987877+05:30
+233,1,admin,Admin,VISIT_CREATED,Visit,VIS-2026-011,Recorded visit for Fatima Khan -> Dr. Karthik Reddy,2026-12-18T11:34:23.981249+05:30
+234,1,admin,Admin,LOGOUT,User,1,User logged out,2026-12-18T11:37:46.258937+05:30
+235,2,dr.sharma,Doctor,LOGIN,User,2,Signed in as Doctor,2026-12-18T11:38:04.502205+05:30
+236,2,dr.sharma,Doctor,TRIAGE_CONFIRMED,TriageRecord,6,Confirmed priority=standard,2026-12-18T11:38:50.621859+05:30
+237,2,dr.sharma,Doctor,LOGOUT,User,2,User logged out,2026-12-18T11:38:54.428015+05:30
+238,12,Anudeep,Patient,LOGIN,User,12,Signed in as Patient,2026-12-18T11:39:20.452694+05:30
+239,12,Anudeep,Patient,LOGOUT,User,12,User logged out,2026-12-18T11:40:44.139157+05:30
+240,1,admin,Admin,LOGIN,User,1,Signed in as Admin,2026-12-18T11:40:58.506613+05:30
+241,1,admin,Admin,APPOINTMENT_BOOKED,Appointment,APT-2026-005,Booked Aravind Nair with Dr. Ananya Sharma,2026-12-18T11:41:54.470353+05:30
+242,1,admin,Admin,LOGOUT,User,1,User logged out,2026-12-18T11:41:58.347329+05:30
+243,1,admin,Admin,LOGIN,User,1,Signed in as Admin,2026-12-18T11:42:30.771310+05:30
+244,1,admin,Admin,APPOINTMENT_BOOKED,Appointment,APT-2026-006,Booked Ramesh Deshmukh with Dr. Ananya Sharma,2026-12-18T11:43:03.095012+05:30
+245,1,admin,Admin,LOGOUT,User,1,User logged out,2026-12-18T11:43:05.767240+05:30
+246,10,patient.ramesh,Patient,LOGIN,User,10,Signed in as Patient,2026-12-18T11:43:17.000491+05:30
+247,10,patient.ramesh,Patient,LOGOUT,User,10,User logged out,2026-12-18T11:43:39.018171+05:30
+248,1,admin,Admin,LOGIN,User,1,Signed in as Admin,2026-12-18T11:43:51.199680+05:30
+249,1,admin,Admin,LAB_ORDER_CREATED,DiagnosticOrder,LAB-2026-006,Ordered scanning,2026-12-18T11:47:10.787609+05:30
+250,1,admin,Admin,COMPLAINT_ESCALATED,PatientComplaint,CMP-2026-003,Escalated for SLA resolution,2026-12-18T11:51:42.879614+05:30
+251,1,admin,Admin,LOGOUT,User,1,User logged out,2026-12-18T11:54:24.541097+05:30
+252,14,dr.reddy,Doctor,LOGIN,User,14,Signed in as Doctor,2026-12-18T11:54:42.486320+05:30
+253,14,dr.reddy,Doctor,LOGOUT,User,14,User logged out,2026-12-18T11:55:30.286030+05:30
+254,8,lab.verma,Lab Staff,LOGIN,User,8,Signed in as Lab Staff,2026-12-18T11:55:42.739224+05:30
+255,8,lab.verma,Lab Staff,LOGOUT,User,8,User logged out,2026-12-18T12:12:46.440914+05:30
+256,2,dr.sharma,Doctor,LOGIN,User,2,Signed in as Doctor,2026-12-18T12:13:36.933236+05:30
+257,2,dr.sharma,Doctor,LOGOUT,User,2,User logged out,2026-12-18T12:14:09.654264+05:30
+258,1,admin,Admin,LOGIN,User,1,Signed in as Admin,2026-12-18T12:14:19.545419+05:30
+259,1,admin,Admin,LOGIN,User,1,Signed in as Admin,2026-12-18T13:45:57.532755+05:30
+260,1,admin,Admin,BILL_FINAL_PDF_DOWNLOADED,BillingRecord,BILL-2026-006,Downloaded A4 Final Bill PDF,2026-12-18T13:46:12.867184+05:30
+261,1,admin,Admin,BILL_PAYMENT_UPDATED,BillingRecord,BILL-2026-006,"Status=refunded, Mode=Cash",2026-12-18T13:46:34.465294+05:30
+262,1,admin,Admin,BILL_FINAL_PDF_DOWNLOADED,BillingRecord,BILL-2026-004,Downloaded A4 Final Bill PDF,2026-12-18T13:48:11.892523+05:30
+263,1,admin,Admin,BILL_FINAL_PDF_DOWNLOADED,BillingRecord,BILL-2026-006,Downloaded Hospital Bill PDF,2026-12-18T13:59:06.762019+05:30
+264,1,admin,Admin,BILL_UPDATED,BillingRecord,BILL-2026-006,"Updated Net=800.00, Balance=0.00",2026-12-18T13:59:27.282934+05:30
+265,1,admin,Admin,BILL_UPDATED,BillingRecord,BILL-2026-006,"Updated Net=800.00, Balance=0.00",2026-12-18T13:59:40.537265+05:30
+266,1,admin,Admin,BILL_UPDATED,BillingRecord,BILL-2026-002,"Updated Net=850.50, Balance=0.00",2026-12-18T14:04:12.469575+05:30
+267,1,admin,Admin,LOGOUT,User,1,User logged out,2026-12-18T14:13:04.579015+05:30
+268,1,admin,Admin,LOGIN,User,1,Signed in as Admin,2026-12-18T14:13:11.425608+05:30
+269,1,admin,Admin,LOGOUT,User,1,User logged out,2026-12-18T14:19:33.459862+05:30
+270,1,admin,Admin,LOGIN,User,1,Signed in as Admin,2026-12-18T14:20:16.734499+05:30
+271,1,admin,Admin,LOGOUT,User,1,User logged out,2026-12-18T14:21:03.721539+05:30
+272,1,admin,Admin,LOGIN,User,1,Signed in as Admin,2026-12-18T14:27:39.298076+05:30
+273,1,admin,Admin,BILL_PAYMENT_RECORDED,BillingRecord,BILL-2026-004,"Paid=400.00 via Cash (partially_paid, Due=440.0)",2026-12-18T14:43:44.805747+05:30
+274,1,admin,Admin,LOGOUT,User,1,User logged out,2026-12-18T14:44:00.539833+05:30
+275,6,reception.rao,Receptionist,LOGIN,User,6,Signed in as Receptionist,2026-12-18T14:45:57.463534+05:30
+276,6,reception.rao,Receptionist,LOGOUT,User,6,User logged out,2026-12-18T14:46:02.225691+05:30
+277,2,dr.sharma,Doctor,LOGIN,User,2,Signed in as Doctor,2026-12-18T14:46:17.409990+05:30
+278,2,dr.sharma,Doctor,LOGOUT,User,2,User logged out,2026-12-18T14:47:12.810130+05:30
+279,1,admin,Admin,LOGIN,User,1,Signed in as Admin,2026-12-18T14:47:20.288236+05:30
+280,1,admin,Admin,STAFF_AVAILABILITY_UPDATED,Staff,STF-005,Status=on_leave,2026-12-18T14:48:31.297694+05:30
+281,1,admin,Admin,STAFF_AVAILABILITY_UPDATED,Staff,STF-005,Status=on_duty,2026-12-18T14:48:35.035482+05:30
+282,1,admin,Admin,STAFF_AVAILABILITY_UPDATED,Staff,STF-007,Status=on_duty,2026-12-18T14:49:09.439445+05:30
+283,1,admin,Admin,SHIFT_SCHEDULED,StaffShift,10,Arjun Verma on 2026-12-18 (14:00-22:00),2026-12-18T14:50:01.749376+05:30
+284,1,admin,Admin,SHIFT_ATTENDANCE_UPDATED,StaffShift,10,Attendance=present,2026-12-18T14:55:55.073834+05:30
+285,1,admin,Admin,SHIFT_ATTENDANCE_UPDATED,StaffShift,9,Attendance=present,2026-12-18T14:55:57.578645+05:30
+286,1,admin,Admin,SHIFT_ATTENDANCE_UPDATED,StaffShift,8,Attendance=present,2026-12-18T14:56:00.320943+05:30
+287,1,admin,Admin,SHIFT_ATTENDANCE_UPDATED,StaffShift,7,Attendance=present,2026-12-18T14:56:03.126230+05:30
+288,1,admin,Admin,SHIFT_ATTENDANCE_UPDATED,StaffShift,5,Attendance=present,2026-12-18T14:56:06.295423+05:30
+289,1,admin,Admin,SUPERVISOR_CONDITION_DETECTED,ResourceEvent,5,Dr. Ananya Sharma marked absent for evening shift on 2026-12-18.,2026-12-18T14:58:21.889145+05:30
+290,1,admin,Admin,SHIFT_ATTENDANCE_UPDATED,StaffShift,9,Attendance=absent,2026-12-18T14:58:21.889145+05:30
+291,1,admin,Admin,SUPERVISOR_CONDITION_DETECTED,ResourceEvent,6,Arjun Verma marked absent for evening shift on 2026-12-18.,2026-12-18T14:58:27.415460+05:30
+292,1,admin,Admin,SHIFT_ATTENDANCE_UPDATED,StaffShift,10,Attendance=absent,2026-12-18T14:58:27.415460+05:30
+293,1,admin,Admin,SHIFT_SCHEDULED,StaffShift,11,Dr. Ananya Sharma on 2026-12-18 (08:00-16:00),2026-12-18T14:58:33.553237+05:30
+294,1,admin,Admin,SHIFT_ATTENDANCE_UPDATED,StaffShift,11,Attendance=present,2026-12-18T14:58:41.597444+05:30
+295,1,admin,Admin,SHIFT_ATTENDANCE_UPDATED,StaffShift,7,Attendance=completed,2026-12-18T14:58:49.992488+05:30
+296,1,admin,Admin,LOGIN,User,1,Signed in as Admin,2026-12-18T15:02:06.874713+05:30
+297,1,admin,Admin,SUPERVISOR_CONDITION_DETECTED,ResourceEvent,9,Dr. Ananya Sharma marked absent for morning shift on 2026-12-18.,2026-12-18T15:02:07.074135+05:30
+298,1,admin,Admin,SHIFT_ATTENDANCE_UPDATED,StaffShift,11,Attendance=absent,2026-12-18T15:02:07.074135+05:30
+299,1,admin,Admin,SHIFT_ATTENDANCE_UPDATED,StaffShift,11,Attendance=present,2026-12-18T15:02:07.329555+05:30
+300,1,admin,Admin,LOGOUT,User,1,User logged out,2026-12-18T15:05:08.772699+05:30
+301,1,admin,Admin,LOGIN,User,1,Signed in as Admin,2026-12-18T15:05:29.403460+05:30
+302,1,admin,Admin,SHIFT_ATTENDANCE_UPDATED,StaffShift,7,Attendance=absent,2026-12-18T15:06:58.945647+05:30
+303,1,admin,Admin,SHIFT_ATTENDANCE_UPDATED,StaffShift,7,Attendance=present,2026-12-18T15:07:07.109953+05:30
+304,1,admin,Admin,SHIFT_ATTENDANCE_UPDATED,StaffShift,11,Attendance=absent,2026-12-18T15:07:57.344398+05:30
+305,1,admin,Admin,SHIFT_ATTENDANCE_UPDATED,StaffShift,7,Attendance=absent,2026-12-18T15:08:22.276869+05:30
+306,1,admin,Admin,SHIFT_ATTENDANCE_UPDATED,StaffShift,11,Attendance=present,2026-12-18T15:14:56.503823+05:30
+307,1,admin,Admin,SHIFT_ATTENDANCE_UPDATED,StaffShift,11,Attendance=absent,2026-12-18T15:15:04.930189+05:30
+308,1,admin,Admin,SUPERVISOR_CONDITION_DETECTED,ResourceEvent,11,Dr. Rohan Kulkarni marked absent for morning shift on 2026-12-18.,2026-12-18T15:27:03.317540+05:30
+309,1,admin,Admin,SHIFT_ATTENDANCE_UPDATED,StaffShift,8,Attendance=absent,2026-12-18T15:27:03.317540+05:30
+310,1,admin,Admin,OPD_TOKEN_ISSUED,OPDToken,OPD-004,Priority=routine,2026-12-18T15:27:44.420653+05:30
+311,1,admin,Admin,LOGOUT,User,1,User logged out,2026-12-18T15:27:48.665297+05:30
+312,1,admin,Admin,LOGIN,User,1,Signed in as Admin,2026-12-18T16:02:16.819455+05:30
+313,1,admin,Admin,BILL_CREATED,BillingRecord,BILL-2026-007,Net total=840.00 for Siddharth Bose,2026-12-18T16:04:09.548461+05:30
+314,1,admin,Admin,TRIAGE_RECORDED,TriageRecord,7,Priority=routine,2026-12-18T16:05:31.108944+05:30
+315,1,admin,Admin,LOGOUT,User,1,User logged out,2026-12-18T16:05:56.040605+05:30
+316,2,dr.sharma,Doctor,LOGIN,User,2,Signed in as Doctor,2026-12-18T16:06:10.439103+05:30
+317,2,dr.sharma,Doctor,TRIAGE_CONFIRMED,TriageRecord,7,Confirmed priority=routine by Dr. Ananya Sharma at 2026-12-18T10:36:25.744746+00:00,2026-12-18T16:06:25.759779+05:30
+318,2,dr.sharma,Doctor,LOGOUT,User,2,User logged out,2026-12-18T16:07:15.798766+05:30

@@ -1,0 +1,5 @@
+id,patient_id,visit_id,assigned_nurse_id,task_title,nursing_notes,priority,status,vital_bp,vital_hr,vital_temp,vital_spo2,intake_output_ml,due_at,completed_at,created_at
+1,3,3,4,Hourly Cardiac Telemetry & BP Check,Monitor ST segment & SpO2,critical,in_progress,,,,,,,,2026-12-16T15:15:03.697333+05:30
+2,4,4,4,IV Hydration & Fever Charting,Record temp q4h,urgent,pending,,,,,,,,2026-12-16T15:15:03.697333+05:30
+3,3,,,...,,routine,pending,,,,,,,,2026-12-18T10:59:46.356783+05:30
+4,2,2,5,Emergency Bed Placement & Nursing Intake,Auto-assigned upon AI Supervisor emergency bed plan approval.,urgent,pending,,,,,,,,2026-12-18T11:06:12.926554+05:30

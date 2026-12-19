@@ -1,0 +1,13 @@
+id,visit_code,patient_id,department_id,visit_type,chief_complaint,diagnosis_summary,prescribed_medicines_json,status,discharge_status,discharge_requested_by_id,discharge_requested_at,discharge_approved_by_doctor_id,discharge_approved_by_user_id,discharge_approved_at,discharge_approval_notes,admitted_at,discharged_at,created_by_id
+1,VIS-2026-001,1,2,emergency,Acute chest tightness and shortness of breath,Acute Coronary Observation,"[{""name"": ""Amlodipine 5mg"", ""dosage"": ""1 tablet once daily (Morning)"", ""duration"": ""30 days"", ""purpose"": ""Blood pressure control"", ""status"": ""Active""}, {""name"": ""Atorvastatin 20mg"", ""dosage"": ""1 tablet at bedtime"", ""duration"": ""30 days"", ""purpose"": ""Lipid management"", ""status"": ""Active""}, {""name"": ""Aspirin 75mg"", ""dosage"": ""1 tablet after lunch"", ""duration"": ""30 days"", ""purpose"": ""Cardiac prophylaxis"", ""status"": ""Active""}]",admitted,admitted,,,,,,,2026-12-16T10:15:02.949198+05:30,,6
+2,VIS-2026-002,2,3,inpatient,Persistent high fever and dehydration,Acute Febrile Illness & Dehydration,"[{""name"": ""Paracetamol 500mg IV / Oral"", ""dosage"": ""1 dose every 8 hours PRN fever"", ""duration"": ""5 days"", ""purpose"": ""Fever management"", ""status"": ""Active""}, {""name"": ""Normal Saline 0.9% 500mL"", ""dosage"": ""IV infusion over 4 hours"", ""duration"": ""2 days"", ""purpose"": ""Rehydration"", ""status"": ""Completed""}, {""name"": ""Metformin 500mg"", ""dosage"": ""1 tablet twice daily with meals"", ""duration"": ""Ongoing"", ""purpose"": ""Glycemic control"", ""status"": ""Active""}]",admitted,admitted,,,,,,,2026-12-16T03:15:02.949198+05:30,2026-12-17T11:12:12.413302+05:30,6
+3,VIS-2026-003,3,1,emergency,"Minor road accident trauma, right forearm",,,discharged,admitted,,,,,,,2026-12-16T14:15:02.949198+05:30,2026-12-17T10:30:00.608250+05:30,6
+4,VIS-2026-004,4,2,inpatient,Uncontrolled hypertension observation,,,admitted,admitted,,,,,,,2026-12-15T15:15:02.949198+05:30,,6
+5,VIS-2026-005,5,1,outpatient,aaa,,,active,admitted,,,,,,,2026-12-17T14:23:23.650358+05:30,,1
+6,VIS-2026-006,5,3,inpatient,fever,,,active,admitted,,,,,,,2026-12-18T10:02:40.234132+05:30,,1
+7,VIS-2026-007,6,4,inpatient,"back pain
+",,,active,admitted,,,,,,,2026-12-18T10:07:21.969515+05:30,,1
+8,VIS-2026-008,6,2,outpatient,...,,,discharged,admitted,,,,,,,2026-12-18T10:09:32.430938+05:30,2026-12-18T11:02:05.562875+05:30,1
+9,VIS-2026-009,3,2,outpatient,heart,,,active,admitted,,,,,,,2026-12-18T10:55:03.231637+05:30,,1
+10,VIS-2026-010,6,2,inpatient,Cardiology Consultation,,,active,admitted,,,,,,,2026-12-18T11:27:01.268927+05:30,,1
+11,VIS-2026-011,4,4,inpatient,backpain,,,active,admitted,,,,,,,2026-12-18T11:34:23.958285+05:30,,1

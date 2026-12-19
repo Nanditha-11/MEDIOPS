@@ -1,0 +1,5 @@
+id,code,name,ward_type,department_id,floor,total_capacity,created_at
+1,WRD-ICU,Intensive Care Unit (ICU),ICU,2,2nd Floor,4,2026-12-16T15:15:03.243530+05:30
+2,WRD-EMG,Emergency Observation Bay,Emergency,1,Ground Floor,4,2026-12-16T15:15:03.247576+05:30
+3,WRD-GEN,General Medical Ward A,General,3,3rd Floor,6,2026-12-16T15:15:03.247576+05:30
+4,WRD-SUR,Surgical Step-Down Ward,Surgical,4,4th Floor,4,2026-12-16T15:15:03.248631+05:30

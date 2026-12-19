@@ -1,0 +1,10 @@
+id,visit_id,patient_id,recommended_department_id,confirmed_department_id,routing_reason,status,confirmed_by_id,created_at
+1,3,3,2,2,Chest tightness routed to Cardiology,confirmed,,2026-12-16T15:15:03.681860+05:30
+2,6,5,3,3,Auto-routed after urgent triage confirmation: General internal medicine evaluation,confirmed,1,2026-12-18T10:03:44.522031+05:30
+3,5,5,1,1,Selected at registration: aaa,confirmed,1,2026-12-18T10:37:07.920191+05:30
+4,7,6,4,4,"Selected at registration: back pain
+",confirmed,1,2026-12-18T10:37:07.920191+05:30
+5,8,6,2,2,Selected at registration: ...,confirmed,1,2026-12-18T10:37:07.920191+05:30
+6,9,3,2,2,Selected at registration: heart,confirmed,1,2026-12-18T10:55:03.273354+05:30
+7,10,6,2,2,Selected at registration: Cardiology Consultation,confirmed,1,2026-12-18T11:27:01.314652+05:30
+8,11,4,4,4,Selected at registration: backpain,confirmed,1,2026-12-18T11:34:23.979088+05:30

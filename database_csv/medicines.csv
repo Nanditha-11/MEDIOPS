@@ -1,0 +1,5 @@
+id,medicine_code,name,category,unit,reorder_level,unit_price,created_at
+1,MED-001,Paracetamol 500mg IV,Analgesic,vials,40,85.00,2026-12-16T15:15:03.320222+05:30
+2,MED-002,Ceftriaxone 1g Injection,Antibiotic,vials,30,140.00,2026-12-16T15:15:03.324455+05:30
+3,MED-003,Epinephrine 1mg/mL Ampoule,Emergency,ampoules,25,110.00,2026-12-16T15:15:03.325468+05:30
+4,MED-004,Normal Saline 0.9% 500mL,IV Fluid,bottles,60,45.00,2026-12-16T15:15:03.326468+05:30

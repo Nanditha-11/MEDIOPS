@@ -1,0 +1,7 @@
+id,bed_id,patient_id,visit_id,status,allocated_by_id,allocated_at,released_at,notes
+1,1,1,1,active,5,2026-12-16T15:15:03.310323+05:30,,Cardiac telemetry monitoring
+2,2,4,4,active,5,2026-12-16T15:15:03.310323+05:30,,BP monitoring
+3,5,3,3,released,5,2026-12-16T15:15:03.310323+05:30,2026-12-17T10:27:35.970655+05:30,Emergency observation
+4,8,2,2,released,5,2026-12-16T15:15:03.310323+05:30,2026-12-17T11:12:12.413302+05:30,IV hydration
+5,5,2,2,active,1,2026-12-18T10:58:56.025739+05:30,,
+6,3,2,2,active,1,2026-12-18T11:06:12.905399+05:30,,AI Supervisor Approved

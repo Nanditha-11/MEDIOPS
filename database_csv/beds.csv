@@ -1,0 +1,14 @@
+id,bed_number,ward_id,status,bed_type,cleaning_status,cleaned_by_id,cleaned_at,notes,created_at
+1,ICU-01,1,occupied,icu_monitored,clean,,,,2026-12-16T15:15:03.249625+05:30
+2,ICU-02,1,occupied,icu_monitored,clean,,,,2026-12-16T15:15:03.254542+05:30
+3,ICU-03,1,occupied,icu_monitored,clean,,,,2026-12-16T15:15:03.255579+05:30
+4,ICU-04,1,maintenance,icu_monitored,clean,,,,2026-12-16T15:15:03.255579+05:30
+5,EMG-01,2,occupied,icu_monitored,clean,1,2026-12-17T10:27:48.509730,,2026-12-16T15:15:03.256605+05:30
+6,EMG-02,2,available,standard,clean,,,,2026-12-16T15:15:03.256605+05:30
+7,EMG-03,2,available,standard,clean,,,,2026-12-16T15:15:03.257543+05:30
+8,GEN-01,3,available,standard,clean,1,2026-12-17T11:12:12.413302,,2026-12-16T15:15:03.257543+05:30
+9,GEN-02,3,available,standard,clean,,,,2026-12-16T15:15:03.258645+05:30
+10,GEN-03,3,available,standard,clean,,,,2026-12-16T15:15:03.258645+05:30
+11,GEN-04,3,available,standard,clean,,,,2026-12-16T15:15:03.259572+05:30
+12,SUR-01,4,available,standard,clean,,,,2026-12-16T15:15:03.259572+05:30
+13,SUR-02,4,available,isolation,clean,,,,2026-12-16T15:15:03.260541+05:30

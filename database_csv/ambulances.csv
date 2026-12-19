@@ -1,0 +1,4 @@
+id,vehicle_number,ambulance_type,driver_name,driver_phone,availability_status,current_location,latitude,longitude,eta_minutes,is_active,created_at
+1,MH-12-MED-101,ALS,Rajesh Pawar,9850022001,available,Main Emergency Bay,,,,True,2026-12-16T15:15:03.341034+05:30
+2,MH-12-MED-102,BLS,Vikash Shinde,9850022002,dispatched,Koregaon Park Sector 4,,,,True,2026-12-16T15:15:03.341034+05:30
+3,MH-12-MED-103,ALS,Mahesh Kale,9850022003,available,North Gate Station,,,,True,2026-12-16T15:15:03.341034+05:30

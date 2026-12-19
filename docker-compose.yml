@@ -1,0 +1,37 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: mediops-postgres
+    environment:
+      POSTGRES_USER: mediops
+      POSTGRES_PASSWORD: mediops
+      POSTGRES_DB: mediops
+    ports:
+      - "5432:5432"
+    volumes:
+      - mediops_pgdata:/var/lib/postgresql/data
+      - ./backend/app/database/postgres_init.sql:/docker-entrypoint-initdb.d/01_init.sql
+
+  ollama:
+    image: ollama/ollama:latest
+    container_name: mediops-ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - mediops_ollama:/root/.ollama
+
+  neo4j:
+    image: neo4j:5.26-community
+    container_name: mediops-neo4j
+    environment:
+      NEO4J_AUTH: neo4j/mediops123
+    ports:
+      - "7474:7474"
+      - "7687:7687"
+    volumes:
+      - mediops_neo4j:/data
+
+volumes:
+  mediops_pgdata:
+  mediops_ollama:
+  mediops_neo4j:

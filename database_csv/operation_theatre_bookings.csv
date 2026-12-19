@@ -1,0 +1,2 @@
+id,ot_room,patient_id,lead_doctor_id,procedure_name,scheduled_start,duration_minutes,status,created_at
+1,Cardiac-OT,3,1,Diagnostic Coronary Angiography (Standby),2026-12-17T17:15:03.672853+05:30,90,scheduled,2026-12-16T15:15:03.706550+05:30

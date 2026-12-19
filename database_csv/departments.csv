@@ -1,0 +1,8 @@
+id,code,name,description,floor,created_at
+1,EMG,Emergency Medicine,24/7 Trauma & Emergency Resuscitation,Ground Floor,2026-12-16T15:15:02.956599+05:30
+2,CRD,Cardiology,Cardiac Care & Interventional Cardiology,2nd Floor,2026-12-16T15:15:02.960928+05:30
+3,GEN,General Medicine,Internal Medicine & Acute Care,3rd Floor,2026-12-16T15:15:02.961957+05:30
+4,ORT,Orthopedics,"Bone, Joint & Trauma Surgery",4th Floor,2026-12-16T15:15:02.962926+05:30
+5,PED,Pediatrics,Pediatric & Neonatal Care,5th Floor,2026-12-16T15:15:02.962926+05:30
+6,LAB,Pathology & Diagnostics,Central Laboratory & Imaging,1st Floor,2026-12-16T15:15:02.962926+05:30
+7,PHM,Central Pharmacy,Inpatient & Outpatient Dispensing,Ground Floor,2026-12-16T15:15:02.963925+05:30

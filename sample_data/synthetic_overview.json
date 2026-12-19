@@ -1,0 +1,18 @@
+{
+  "dataset_notice": "All patients, visits, staff, billing, and SOP records in this demonstration dataset are 100% synthetic.",
+  "roles": [
+    "Admin",
+    "Doctor",
+    "Nurse",
+    "Receptionist",
+    "Pharmacist",
+    "Lab Staff",
+    "Hospital Manager"
+  ],
+  "default_demo_password": "Password@123",
+  "sample_workflows": [
+    "Emergency Bed Allocation (LangGraph Supervisor -> Bed Agent -> Doctor Agent -> Staff Agent -> Human Approval)",
+    "Hospital-Wide Operational Scan",
+    "Role-Filtered SOP RAG Search"
+  ]
+}

@@ -1,0 +1,11 @@
+id,visit_id,patient_id,arrival_mode,allergies,medical_history_notes,current_medications,intake_complete,recorded_by_id,created_at
+1,1,1,ambulance,Penicillin,Hypertension (synthetic),Amlodipine 5mg,True,5,2026-12-16T15:15:03.292287+05:30
+2,2,2,walk_in,None known,Type 2 Diabetes (synthetic),Metformin 500mg,True,6,2026-12-16T15:15:03.292287+05:30
+3,3,3,walk_in,,,,False,6,2026-12-16T15:15:03.292287+05:30
+4,5,5,walk_in,,,,False,1,2026-12-17T14:23:23.679380+05:30
+5,6,5,walk_in,,,,False,1,2026-12-18T10:02:40.266446+05:30
+6,7,6,walk_in,,,,False,1,2026-12-18T10:07:21.984513+05:30
+7,8,6,walk_in,,,,False,1,2026-12-18T10:09:32.440676+05:30
+8,9,3,ambulance,,,,False,1,2026-12-18T10:55:03.269023+05:30
+9,10,6,walk_in,,,,False,1,2026-12-18T11:27:01.312144+05:30
+10,11,4,walk_in,,,,False,1,2026-12-18T11:34:23.978091+05:30

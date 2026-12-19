@@ -1,0 +1,5 @@
+id,token_number,patient_id,doctor_id,department_id,priority,status,issued_at,called_at
+1,OPD-001,2,1,2,routine,consulting,2026-12-16T15:15:03.700450+05:30,2026-12-17T10:27:12.577566+05:30
+2,OPD-002,5,2,1,urgent,completed,2026-12-16T15:15:03.700450+05:30,
+3,OPD-003,2,3,1,routine,consulting,2026-12-18T10:58:40.747758+05:30,2026-12-18T10:58:43.916205+05:30
+4,OPD-004,3,1,1,routine,waiting,2026-12-18T15:27:44.424649+05:30,

@@ -1,0 +1,14 @@
+id,visit_id,patient_id,doctor_id,assignment_reason,status,assigned_by_id,assigned_at,ended_at
+1,1,1,1,Primary Cardiac ICU Care,active,1,2026-12-16T15:15:03.285286+05:30,
+2,2,2,3,General Medicine Inpatient Management,active,1,2026-12-16T15:15:03.285286+05:30,
+3,3,3,2,Emergency Trauma Evaluation,active,5,2026-12-16T15:15:03.285286+05:30,
+4,4,4,1,Hypertensive Crisis Monitoring,active,1,2026-12-16T15:15:03.285286+05:30,
+5,5,5,2,Assigned via Emergency Medicine (aaa),active,1,2026-12-18T10:37:07.918087+05:30,
+6,6,5,3,Assigned via General Medicine (fever),active,1,2026-12-18T10:37:07.918087+05:30,
+7,7,6,4,"Assigned via Orthopedics (back pain
+)",active,1,2026-12-18T10:37:07.918087+05:30,
+8,8,6,1,Assigned via Cardiology (...),active,1,2026-12-18T10:37:07.918087+05:30,
+9,9,3,1,Assigned via Cardiology (heart),active,1,2026-12-18T10:55:03.264999+05:30,
+10,2,2,1,Approved from AI Supervisor emergency bed workflow,active,1,2026-12-18T11:06:12.925554+05:30,
+11,10,6,1,Assigned via Cardiology (Cardiology Consultation),active,1,2026-12-18T11:27:01.306069+05:30,
+12,11,4,4,Assigned via Orthopedics (backpain),active,1,2026-12-18T11:34:23.977093+05:30,

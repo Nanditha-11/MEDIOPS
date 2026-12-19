@@ -1,0 +1,7 @@
+id,appointment_code,patient_id,doctor_id,department_id,scheduled_at,duration_minutes,reason,status,notes,created_by_id,created_at
+1,APT-2026-001,5,1,2,2026-12-16T17:15:02.949198+05:30,30,Cardiology Consultation,completed,,6,2026-12-16T15:15:03.278140+05:30
+2,APT-2026-002,2,3,3,2026-12-16T19:15:02.949198+05:30,30,Inpatient Review,completed,,6,2026-12-16T15:15:03.278140+05:30
+3,APT-2026-003,1,1,2,2026-12-16T12:15:02.949198+05:30,30,Initial Cardiac Assessment,completed,,6,2026-12-16T15:15:03.278140+05:30
+4,APT-2026-004,2,3,3,2026-12-18T11:57:00+05:30,30,fever,completed,,1,2026-12-18T10:57:39.318346+05:30
+5,APT-2026-005,3,1,2,2026-12-18T12:41:00+05:30,30,heart,scheduled,,1,2026-12-18T11:41:54.467656+05:30
+6,APT-2026-006,1,1,2,2026-12-18T14:44:00+05:30,30,heart,scheduled,,1,2026-12-18T11:43:03.092895+05:30

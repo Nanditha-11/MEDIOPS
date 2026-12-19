@@ -1,0 +1,9 @@
+id,name,description,created_at
+1,Admin,"Full system administration, configuration, audit logs, and user governance.",2026-12-16T15:15:02.950198+05:30
+2,Doctor,"Assigned patient records, clinical triage review, diagnostics, and AI documentation.",2026-12-16T15:15:02.953623+05:30
+3,Nurse,"Patient observations, triage support, bed allocation, and nursing handover notes.",2026-12-16T15:15:02.953623+05:30
+4,Receptionist,"Patient registration, intake, appointments, ambulance requests, and billing.",2026-12-16T15:15:02.954587+05:30
+5,Pharmacist,"Medicine catalogue, batch stock-in/stock-out transactions, and expiry alerts.",2026-12-16T15:15:02.954587+05:30
+6,Lab Staff,Diagnostic order processing and test result recording.,2026-12-16T15:15:02.955592+05:30
+7,Hospital Manager,"Operational reports, resource utilization, shift scheduling, and AI Supervisor oversight.",2026-12-16T15:15:02.955592+05:30
+8,Patient,"Patient self-service portal for admission status, consulted doctors, tests, medicines, and bills.",2026-12-16T15:15:02.955592+05:30

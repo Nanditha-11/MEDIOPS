@@ -1,0 +1,5 @@
+id,email,purpose,otp_hash,attempts,is_used,expires_at,created_at
+1,anudeepnagula999@gmail.com,verification,[PROTECTED_HASH],0,False,2026-12-16T16:11:04.250519+05:30,2026-12-16T16:01:04.491453+05:30
+2,anudeepnagula999@gmail.com,login,[PROTECTED_HASH],0,True,2026-12-16T16:21:18.916722+05:30,2026-12-16T16:11:19.567416+05:30
+3,sirumallasaisrikaran@gmail.com,login,[PROTECTED_HASH],1,True,2026-12-16T16:23:32.050043+05:30,2026-12-16T16:13:32.684222+05:30
+4,anudeepnagula999@gmail.com,password_reset,[PROTECTED_HASH],0,True,2026-12-18T10:26:02.897820+05:30,2026-12-18T10:16:03.507730+05:30

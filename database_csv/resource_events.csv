@@ -1,0 +1,12 @@
+id,event_type,severity,description,resolved,created_at
+1,equipment_faulty,critical,1 diagnostic unit(s) unavailable/faulty.,False,2026-12-16T15:56:01.832698+05:30
+2,bed_maintenance,warning,Bed EMG-01 moved to maintenance.,False,2026-12-17T10:27:40.970106+05:30
+3,staff_shortage,warning,Arjun Verma marked absent for morning shift on 2026-12-16.,False,2026-12-18T11:04:48.759717+05:30
+4,icu_full,critical,ICU capacity full; overflow step-down bed contingency active.,False,2026-12-18T11:07:09.941320+05:30
+5,staff_shortage,warning,Dr. Ananya Sharma marked absent for evening shift on 2026-12-18.,False,2026-12-18T14:58:21.882256+05:30
+6,staff_shortage,warning,Arjun Verma marked absent for evening shift on 2026-12-18.,False,2026-12-18T14:58:27.413461+05:30
+7,staff_shortage,warning,"Absent shift for Dr. Ananya Sharma (evening); suggested replacement: Deepak Joshi, RN.",False,2026-12-18T14:58:49.232779+05:30
+8,staff_shortage,warning,Absent shift for Arjun Verma (evening); suggested replacement: Neha Singh.,False,2026-12-18T14:58:49.237772+05:30
+9,staff_shortage,warning,Dr. Ananya Sharma marked absent for morning shift on 2026-12-18.,False,2026-12-18T15:02:07.072134+05:30
+10,staff_shortage,warning,"Absent shift for Dr. Ananya Sharma (morning); suggested replacement: Deepak Joshi, RN.",False,2026-12-18T15:08:08.547900+05:30
+11,staff_shortage,warning,Dr. Rohan Kulkarni marked absent for morning shift on 2026-12-18.,False,2026-12-18T15:27:03.311161+05:30

@@ -1,0 +1,6 @@
+id,staff_id,user_id,doctor_code,full_name,specialization,department_id,qualification,experience_years,availability_status,max_active_patients,consultation_fee,is_active,created_at
+1,1,2,DOC-101,Dr. Ananya Sharma,Cardiology,2,"MD, DM (Cardiology)",12,off_duty,8,900.00,True,2026-12-16T15:15:03.227355+05:30
+2,2,3,DOC-102,Dr. Rohan Kulkarni,Emergency Medicine,1,MD (Emergency Med),9,off_duty,10,750.00,True,2026-12-16T15:15:03.234089+05:30
+3,3,4,DOC-103,Dr. Priya Menon,General Medicine,3,MD (Internal Medicine),11,available,10,600.00,True,2026-12-16T15:15:03.236100+05:30
+4,,14,DOC-104,Dr. Karthik Reddy,Orthopedics,4,MS (Ortho),8,available,6,800.00,True,2026-12-16T15:15:03.236100+05:30
+5,,15,DOC-105,Dr. Sneha Gupta,Pediatrics,5,MD (Pediatrics),7,available,8,650.00,True,2026-12-16T15:15:03.237098+05:30

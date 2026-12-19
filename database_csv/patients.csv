@@ -1,0 +1,8 @@
+id,user_id,patient_code,full_name,age,gender,blood_group,contact_number,email,address,emergency_contact_name,emergency_contact_phone,insurance_provider,insurance_policy_number,is_synthetic_demo,is_archived,created_at,updated_at
+1,10,PAT-2026-001,Ramesh Deshmukh,62,Male,O+,9820010001,,"12 MG Road, Pune",Sunita Deshmukh,9820010099,Star Health,SH-889120,True,False,2026-12-16T15:15:03.261645+05:30,2026-12-16T15:15:03.657015+05:30
+2,11,PAT-2026-002,Meenakshi Iyer,48,Female,A+,9820010002,,"44 Indiranagar, Bengaluru",Raghav Iyer,9820010098,HDFC ERGO,HE-445210,True,False,2026-12-16T15:15:03.267241+05:30,2026-12-16T15:15:03.658375+05:30
+3,,PAT-2026-003,Aravind Nair,34,Male,B+,9820010003,,"8 Marine Drive, Kochi",Divya Nair,9820010097,ICICI Lombard,IL-331900,True,False,2026-12-16T15:15:03.267241+05:30,2026-12-16T15:15:03.267241+05:30
+4,,PAT-2026-004,Fatima Khan,71,Female,AB+,9820010004,,"19 Banjara Hills, Hyderabad",Imran Khan,9820010096,New India Assurance,NI-772134,True,False,2026-12-16T15:15:03.268232+05:30,2026-12-16T15:15:03.268232+05:30
+5,,PAT-2026-005,Siddharth Bose,27,Male,O-,9820010005,,"5 Park Street, Kolkata",Anjali Bose,9820010095,,,True,False,2026-12-16T15:15:03.269182+05:30,2026-12-16T15:15:03.269182+05:30
+6,12,PAT-2026-006,Anudeep,20,Male,O+,9618295237,anudeepnagula999@gmail.com,karimnagar,,,,,True,False,2026-12-16T16:10:36.909926+05:30,2026-12-16T16:10:36.909926+05:30
+7,13,PAT-2026-007,karan,20,Male,O+,9289625734,sirumallasaisrikaran@gmail.com,hanamkonda,,,,,True,False,2026-12-16T16:13:19.667274+05:30,2026-12-16T16:13:19.667274+05:30

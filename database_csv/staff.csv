@@ -1,0 +1,13 @@
+id,user_id,staff_code,full_name,designation,department_id,phone,email,availability_status,is_active,created_at
+1,2,STF-001,Dr. Ananya Sharma,Senior Cardiologist,2,9810011001,sharma@mediops.local,off_duty,True,2026-12-16T15:15:03.217847+05:30
+2,3,STF-002,Dr. Rohan Kulkarni,Emergency Physician,1,9810011002,kulkarni@mediops.local,off_duty,True,2026-12-16T15:15:03.222266+05:30
+3,4,STF-003,Dr. Priya Menon,Consultant Internal Medicine,3,9810011003,menon@mediops.local,on_duty,True,2026-12-16T15:15:03.223266+05:30
+4,5,STF-004,"Kavita Patel, RN",Charge Nurse - Emergency,1,9810011004,patel@mediops.local,on_duty,True,2026-12-16T15:15:03.224264+05:30
+5,16,STF-005,"Deepak Joshi, RN",ICU Senior Nurse,2,9810011005,stf-005@mediops.local,on_duty,True,2026-12-16T15:15:03.224264+05:30
+6,7,STF-006,"Meera Iyer, PharmD",Chief Pharmacist,7,9810011006,iyer@mediops.local,on_duty,True,2026-12-16T15:15:03.225363+05:30
+7,8,STF-007,Arjun Verma,Senior Lab Technologist,6,9810011007,verma@mediops.local,off_duty,True,2026-12-16T15:15:03.225363+05:30
+8,6,STF-008,Suresh Rao,Front Desk Coordinator,3,9810011008,rao@mediops.local,on_duty,True,2026-12-16T15:15:03.226307+05:30
+9,17,STF-009,Kavita Mehta,Admissions Receptionist,3,9810011009,mehta@mediops.local,on_duty,True,2026-12-17T15:07:44.185079+05:30
+10,18,STF-010,"Rohan Kapoor, PharmD",Clinical Pharmacist,7,9810011010,kapoor@mediops.local,on_duty,True,2026-12-17T15:07:44.188072+05:30
+11,19,STF-011,Neha Singh,Diagnostic Lab Technologist,6,9810011011,singh@mediops.local,on_duty,True,2026-12-17T15:07:44.190071+05:30
+12,20,STF-012,Arvind Rao,Operations Manager,3,9810011012,manager.rao@mediops.local,on_duty,True,2026-12-17T15:07:44.192175+05:30

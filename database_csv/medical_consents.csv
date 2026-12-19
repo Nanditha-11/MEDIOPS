@@ -1,0 +1,2 @@
+id,patient_id,visit_id,consent_type,scope_details,status,signed_by,recorded_by_id,created_at
+1,3,3,ICU Care & Telemetry,"Consent for ICU admission, ECG telemetry, and diagnostic blood sampling.",granted,Sunita Deshmukh (Next of Kin),,2026-12-16T15:15:03.693287+05:30

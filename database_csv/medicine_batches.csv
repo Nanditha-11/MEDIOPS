@@ -1,0 +1,5 @@
+id,medicine_id,batch_number,quantity,expiry_date,supplier_name,received_at
+1,1,BCH-2409A,120,2027-08-13,Cipla Healthcare,2026-12-16T15:15:03.327468+05:30
+2,2,BCH-2408B,17,2027-06-14,Sun Pharma,2026-12-16T15:15:03.331949+05:30
+3,3,BCH-2405E,14,2027-01-05,Dr. Reddy's Labs,2026-12-16T15:15:03.336947+05:30
+4,4,BCH-2411N,200,2027-11-01,Baxter India,2026-12-16T15:15:03.338946+05:30
